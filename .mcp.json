@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "n8n-workflows": {
+      "command": "npx",
+      "args": ["n8n-mcp"],
+      "env": {
+        "MCP_MODE": "stdio",
+        "N8N_API_URL": "https://n8n.szmedia.fr",
+        "N8N_API_KEY": "${N8N_API_KEY}",
+        "LOG_LEVEL": "error",
+        "DISABLE_CONSOLE_OUTPUT": "true",
+        "N8N_MCP_TELEMETRY_DISABLED": "true"
+      }
+    }
+  }
+}
